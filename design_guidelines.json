@@ -1,0 +1,145 @@
+{
+  "theme_and_archetype": {
+    "theme": "dark",
+    "archetype": "5 (Jewel & Luxury / Apple Style Premium)",
+    "description": "A sleek, immersive, high-contrast dark theme inspired by Apple's dark mode and Jeton's award-winning premium UI. Features deep blacks, 'Crystal Glass' surfaces, smooth scroll-triggered storytelling, bento grids, and a striking, cinematic red accent to represent the blood group domain."
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter leading-none font-medium",
+      "h2": "text-3xl sm:text-4xl tracking-tight leading-tight font-medium",
+      "h3": "text-xl sm:text-2xl tracking-tight leading-snug font-medium",
+      "h4": "text-lg sm:text-xl tracking-tight font-medium",
+      "body": "text-base leading-relaxed font-light",
+      "small": "text-sm leading-normal font-light",
+      "overline": "text-xs tracking-[0.2em] uppercase font-medium"
+    },
+    "rules": {
+      "headings": "Never use Inter or generic sans for headings. Apply fluid typography.",
+      "letter_spacing": "Heavy tracking-tighter for headers > 32px to create that premium Apple look.",
+      "contrast": "Always maintain minimum WCAG AA contrast. Use text shadow over images."
+    }
+  },
+  "colors": {
+    "background": {
+      "default": "#000000",
+      "surface": "#0A0A0B",
+      "surface_elevated": "#121214",
+      "glass": "rgba(255, 255, 255, 0.03)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1A6",
+      "tertiary": "#86868B",
+      "inverse": "#000000"
+    },
+    "brand": {
+      "primary": "#FF3B30",
+      "primary_hover": "#E3242B",
+      "primary_glow": "rgba(255, 59, 48, 0.4)"
+    },
+    "status": {
+      "success": "#32D74B",
+      "warning": "#FF9F0A",
+      "error": "#FF453A"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.08)",
+      "strong": "rgba(255, 255, 255, 0.15)",
+      "glass": "rgba(255, 255, 255, 0.1)"
+    },
+    "rules": {
+      "no_pure_grey": "All greys must be slightly tinted with blue or warm hues. Using deep space blacks.",
+      "gradients": "Avoid flat full-screen gradients. Use mesh gradients or blurred orbs behind crystal glass surfaces.",
+      "hover": "Explicitly set text color on hover. E.g., hover:bg-[#121214] hover:text-white"
+    }
+  },
+  "spacing_and_layout": {
+    "system": "Tailwind standard scale but doubled (p-8, p-12, p-16, p-24, p-32). Generous breathing room.",
+    "grids": {
+      "marketing": "Asymmetric Bento Grids. Base grid-cols-1 md:grid-cols-12 with wide gaps (gap-8). Mix spans (col-span-8 row-span-2) with smaller spans.",
+      "dashboard": "Tight functional grids. grid-cols-1 md:grid-cols-3 lg:grid-cols-4 with gap-6. Heights must stretch.",
+      "technical": "Items inside grids must be direct children. Use align-items: start and align-self: stretch."
+    },
+    "containers": "Max-width containers (max-w-7xl) centered with mx-auto and generous horizontal padding (px-6 md:px-12)."
+  },
+  "surface_styles": {
+    "header_nav": "Crystal Glass: backdrop-blur-2xl bg-black/60 border-b border-white/10. Sticky top-0 z-50.",
+    "cards_bento": "Solid Flat: bg-[#121214] border border-white/10 rounded-3xl overflow-hidden hover:-translate-y-1 transition-transform duration-300 shadow-2xl",
+    "modals_dialogs": "Crystal Glass Overlay: backdrop-blur-xl bg-black/40 with Modal bg-[#121214] border border-white/10 rounded-2xl.",
+    "inputs": "Flat minimalistic: bg-black/50 border border-white/20 focus:border-[#FF3B30] focus:ring-1 focus:ring-[#FF3B30] rounded-lg p-3 text-white"
+  },
+  "motion_and_interactions": {
+    "scrolling": "Smooth scroll using Lenis is MANDATORY for the Apple-like storytelling feel.",
+    "reveals": "Staggered fade-in-up via Framer Motion on scroll using viewport={{ once: true, margin: '-100px' }}.",
+    "hover": "Subtle scales (scale-105 on images), border color shifts, and glow effects on primary buttons.",
+    "accessibility": "Respect prefers-reduced-motion."
+  },
+  "components_and_ui": {
+    "buttons": "Premium capsule shapes (rounded-full). Primary uses Brand Red (#FF3B30) with subtle glow. Secondary uses Glass (bg-white/10 hover:bg-white/20).",
+    "forms": "Use customized Shadcn UI. Multi-step forms must have clear progress indicators (Apple style segmented dots or bars).",
+    "photo_upload": "Custom styled dropzone. No default file inputs. Must support browsing files.",
+    "data_testid": "ALL interactive elements must have a data-testid attribute (e.g., data-testid='submit-registration-btn').",
+    "icons": "lucide-react or @phosphor-icons/react (Duotone).",
+    "tech_stack": "React (.js extensions, NO TSX), Tailwind CSS, Framer Motion, Shadcn UI."
+  },
+  "media_and_images": {
+    "logo": {
+      "url": "https://customer-assets.emergentagent.com/job_3ba7af3b-c784-4ea9-82f9-3c47e11bc284/artifacts/eqo8covp_ChatGPT%20Image%20Apr%204%2C%202026%20at%2008_49_04%20PM.png",
+      "description": "MyGaadiNumber main brand logo. Use in header and footer."
+    },
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1647108188039-4d5048f19a58?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHxkYXJrJTIwZWxlZ2FudCUyMGxpcXVpZCUyMGdsYXNzJTIwYmFja2dyb3VuZCUyME9SJTIwcHJlbWl1bSUyMGFic3RyYWN0JTIwYmxhY2slMjAzZHxlbnwwfHx8fDE3NzU0NDk0NDN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract black and white premium liquid swirl. Use as ambient background for hero section with a dark overlay (bg-black/60) to ensure text readability."
+    },
+    "feature_bg_1": {
+      "url": "https://images.unsplash.com/photo-1590503002120-e14b164def47?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHw0fHxkYXJrJTIwZWxlZ2FudCUyMGxpcXVpZCUyMGdsYXNzJTIwYmFja2dyb3VuZCUyME9SJTIwcHJlbWl1bSUyMGFic3RyYWN0JTIwYmxhY2slMjAzZHxlbnwwfHx8fDE3NzU0NDk0NDN8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Elegant dark abstract fluid texture. Use for Bento grid card backgrounds or secondary sections."
+    },
+    "3d_medical_asset": {
+      "url": "https://images.unsplash.com/photo-1688717579404-46566c4b72c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG1lZGljYWwlMjBkbmElMjAzZCUyMHJlbmRlciUyME9SJTIwcHJlbWl1bSUyMDNkJTIwc2hhcGVzfGVufDB8fHx8MTc3NTQ0OTQzMHww&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract 3D shape representing medical/blood connections. Overlay with red brand tint via CSS mix-blend-mode if necessary."
+    },
+    "rules": "No placeholder URLs allowed. Images must use object-cover. Max height 80vh on mobile."
+  },
+  "pages_and_features": {
+    "header": "Fixed Crystal Glass navigation. Links: Home, About, Privacy & Security, Terms & Conditions, Contact Us. Show Login/Dashboard buttons based on auth state.",
+    "home_page": {
+      "hero": "Immersive dark cinematic hero. Large typography. Two primary CTAs: 'Register / Consumer' and 'Search Blood Group'.",
+      "wallet_section": "Wallet balance display with 'Withdraw' request button (asks for UPI ID for manual payment). Visbile in a user dashboard/menu."
+    },
+    "auth_flow": {
+      "login_method": "Username and Password exclusively (Google Login disabled). Session persists.",
+      "registration_form_steps": [
+        "1. Individual Details (Name, Photo upload via file browser, Blood Group with 'Fill later', Alternative Contact Number - optional)",
+        "2. Vehicle Details (Vehicle 1 mandatory, Vehicle 2 and 3 optional)",
+        "3. Family Details (Max 3 members: Name, Photo, Blood Group)",
+        "4. Payment & Referral (Optional Referral Code for 25rs off. Lifetime sub is 150rs. Ask for UPI ID)",
+        "5. Consent & Disclaimer Checklist (Not responsible for false info, details shared in emergency)"
+      ],
+      "post_login_behavior": "Already registered users clicking 'Register' on the same device are auto-logged in and can modify details without payment. No refund after registration."
+    },
+    "emergency_search": "Search by Vehicle Number. Authenticated users only. Shows complete details including photos in case of emergency.",
+    "referral_system": "Each user has a unique referral code. Referrer gets 50rs in wallet, referred gets 25rs off.",
+    "content_pages": {
+      "about": "1000-2000 words of valid placeholder info on helping people via blood group information in emergencies.",
+      "privacy_security": "1000-2000 words focusing on data protection and emergency sharing consent.",
+      "terms_conditions": "1000-2000 words including 'No refund and cancellation policy' and disclaimer about false info.",
+      "contact_us": "1000-2000 words. Must display Business Address: 'India, hyderabad, telangana, kukatpally, as raju nagar, chaiminaenclave door.no 302, pincode 500072'. Contact: '+91 9014556536'. Must explicitly state 'Contact us for cancellation related queries'."
+    }
+  },
+  "instructions_to_main_agent": {
+    "framework": "Use React + Tailwind. Create pages as standard React components in .js files (NOT .tsx).",
+    "routing": "Setup react-router-dom for the 5 pages.",
+    "forms": "Build the multi-step registration form using standard React state or react-hook-form.",
+    "components": "Integrate Shadcn primitives (Dialog, Button, Input, Checkbox, Tabs) but heavily override styles to match the 'Crystal Glass' and 'Solid Flat' dark mode specifications.",
+    "animations": "Use framer-motion for page transitions and scroll reveals.",
+    "data_storage": "Mock the backend using localStorage or JSON server, but build the frontend architecture as if connecting to a real API (services/api.js).",
+    "testing": "Ensure EVERY button, input, and significant link has a data-testid."
+  }
+}
